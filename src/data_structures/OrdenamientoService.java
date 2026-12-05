@@ -1,13 +1,12 @@
 package data_structures;
 
 import models.ResultadoOrdenamiento;
-
 import java.util.Random;
 
 /**
  * Institución: Universidad Tecnológica de Torreón.
  * Carrera: Ingeniería en Desarrollo de Software.
- * Alumno: [Juan Diego Arroyo Bucio.]
+ Alumno: [Juan Diego Arroyo Bucio.]
  * Materia: Estructura de Datos.
  */
 public class OrdenamientoService {
@@ -78,7 +77,6 @@ public class OrdenamientoService {
         }
         long finNs = System.nanoTime();
 
-        this.arregloSelection = arr;
         double tiempoMs = (finNs - inicioNs) / 1_000_000.0;
         return new ResultadoOrdenamiento("Selection Sort", tiempoMs, pasos);
     }
@@ -106,7 +104,6 @@ public class OrdenamientoService {
         }
         long finNs = System.nanoTime();
 
-        this.arregloInsertion = arr;
         double tiempoMs = (finNs - inicioNs) / 1_000_000.0;
         return new ResultadoOrdenamiento("Insertion Sort", tiempoMs, pasos);
     }
@@ -122,7 +119,6 @@ public class OrdenamientoService {
         }
         long finNs = System.nanoTime();
 
-        this.arregloQuick = arr;
         double tiempoMs = (finNs - inicioNs) / 1_000_000.0;
         return new ResultadoOrdenamiento("Quick Sort", tiempoMs, contadorPasos[0]);
     }
